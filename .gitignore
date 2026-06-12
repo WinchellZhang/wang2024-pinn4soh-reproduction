@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded papers and archives
+*.pdf
+*.zip
+*.part
+
+# Raw and generated datasets
+data/raw/
+data/processed/
+external/PINN4SOH_src/wang-fujin-PINN4SOH-d26bc1f/data/
+
+# Upstream bundled outputs and local model artifacts
+external/PINN4SOH_src/wang-fujin-PINN4SOH-d26bc1f/results/
+external/PINN4SOH_src/wang-fujin-PINN4SOH-d26bc1f/pretrained model/
+*.pth
+*.pt
+*.npy
+*.npz
+*.log
+*.pid
+
+# Local audit-only outputs
+reports/audit_smoke_2c/
+reports/full_matrix_small4/audit_summary.json
